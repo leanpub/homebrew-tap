@@ -2,27 +2,27 @@
 class Leanpub < Formula
   desc "Work with your Leanpub books from the command line"
   homepage "https://leanpub.com/help/cli"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     on_arm do
-      url "https://leanpub.com/downloads/cli/v0.1.2/leanpub-aarch64-apple-darwin.tar.gz"
-      sha256 "acfcaba1a2ab0117e762ffd16e78c37e4d1ee621b971da753af189f191db8849"
+      url "https://leanpub.com/downloads/cli/v0.1.3/leanpub-aarch64-apple-darwin.tar.gz"
+      sha256 "c40e2c770c19f8def3fcf83ad62098bb1d8a7ca0c526c7ac7a0a017d615af0bb"
     end
     on_intel do
-      url "https://leanpub.com/downloads/cli/v0.1.2/leanpub-x86_64-apple-darwin.tar.gz"
-      sha256 "7a90b949b83090733e4a7cab1cde8967d50bf72e12d8020761d8adaf1be64fa7"
+      url "https://leanpub.com/downloads/cli/v0.1.3/leanpub-x86_64-apple-darwin.tar.gz"
+      sha256 "ceb533222690db7e6a3bacbfa2e0df472c4a2396e05c40c750c4704137364b07"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://leanpub.com/downloads/cli/v0.1.2/leanpub-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "6cb29b01fc523982f307649d2412e469c774661386d0ebc05c7b5de7db0fbcbc"
+      url "https://leanpub.com/downloads/cli/v0.1.3/leanpub-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "5380ad70a73b6759f4858bcb9ed0c8bb9dfff8cf77e57686ce9906a98ff58f84"
     end
     on_intel do
-      url "https://leanpub.com/downloads/cli/v0.1.2/leanpub-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e431bdb66c99e17e9651ef36bc35951c33bc5068817de915725ebaa918b7a852"
+      url "https://leanpub.com/downloads/cli/v0.1.3/leanpub-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a1d9d053849b4f9a6fdb29d61381a70da47e8ddef4a080681ce8de426321a67b"
     end
   end
 
